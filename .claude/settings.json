@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:evolve-mech-hub.base44.app)",
+      "Read(//d/eClerx Services Ltd. Dropbox/mahesh mohite/Mahesh Data/Profile/Desktop/Samples/geo-nectar/Mecavolve/**)",
+      "Bash(\"d:/eClerx Services:*)"
+    ]
+  }
+}
