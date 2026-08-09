@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased;
+    background-color: #0A0F12;
+    color: #CBD5E1;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    color: #FFFFFF;
+  }
+  a {
+    @apply transition-colors duration-200;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center gap-2 px-6 py-2.5 rounded-btn font-semibold text-sm
+           transition-all duration-200 border whitespace-nowrap tracking-wide cursor-pointer;
+  }
+  .btn-accent {
+    @apply bg-accent text-bg border-accent hover:bg-accent-dark hover:border-accent-dark
+           hover:-translate-y-px;
+    color: #0A0F12;
+  }
+  .btn-outline {
+    @apply bg-transparent text-white border-white/40
+           hover:border-accent hover:text-accent;
+  }
+  .btn-dark {
+    @apply bg-bg-surface text-white border-border
+           hover:border-accent hover:text-accent;
+  }
+
+  /* Section patterns */
+  .section-eyebrow {
+    @apply block text-[0.7rem] font-bold tracking-[3px] uppercase text-accent mb-3;
+  }
+  .section-title {
+    @apply text-2xl md:text-3xl lg:text-[2.25rem] font-bold text-white leading-tight mb-4;
+  }
+  .section-sub {
+    @apply text-[0.95rem] text-muted leading-relaxed;
+  }
+
+  /* Card */
+  .card {
+    @apply bg-bg-surface rounded-card border border-border
+           transition-all duration-300;
+  }
+  .card:hover {
+    @apply border-border-light -translate-y-0.5;
+  }
+
+  /* Nav */
+  .nav-link {
+    @apply flex items-center gap-1 px-3 py-2 text-[0.87rem] font-medium
+           text-white/70 rounded hover:text-white transition-colors duration-200
+           cursor-pointer whitespace-nowrap;
+  }
+  .nav-link.active {
+    @apply text-white;
+  }
+}
+
+@layer utilities {
+  .bg-grid-overlay {
+    background-image:
+      linear-gradient(rgba(0,245,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,245,255,0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #00F5FF 0%, #0066FF 100%);
+  }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+}
